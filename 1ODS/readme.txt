@@ -1,0 +1,1 @@
+ODS(Operation Data Store)​ 原始数据，此层保存最原始数据，并且备份，备份时可以压缩。

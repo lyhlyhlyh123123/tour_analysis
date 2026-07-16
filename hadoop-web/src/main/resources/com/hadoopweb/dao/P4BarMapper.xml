@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hadoopweb.dao.P4BarMapper">
+  <resultMap id="BaseResultMap" type="com.hadoopweb.pojo.entity.P4Bar">
+    <!--@mbg.generated-->
+    <!--@Table p4_bar-->
+    <result column="regin" jdbcType="VARCHAR" property="regin" />
+    <result column="arrivals" jdbcType="DOUBLE" property="arrivals" />
+    <result column="foreigner" jdbcType="DOUBLE" property="foreigner" />
+    <result column="num" jdbcType="DOUBLE" property="num" />
+    <result column="abroad" jdbcType="DOUBLE" property="abroad" />
+    <result column="domestic" jdbcType="DOUBLE" property="domestic" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    region, arrivals, foreigner, num, abroad, domestic
+  </sql>
+  <select id="find" resultMap="BaseResultMap">
+        <!--@mbg.generated-->
+        select
+        <include refid="Base_Column_List"/>
+        from p4_bar
+    </select>
+</mapper>

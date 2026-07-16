@@ -1,0 +1,133 @@
+.container {
+  margin:auto auto auto auto;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-panel {
+  width: 150%; /* 确保main-panel的宽度合适 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-left: 120px;
+}
+.corp-title-text{
+  min-width: 210px;
+  height: 100%;
+  position: relative;
+  top: -4px;
+  background: #4FA6E5;
+  border-bottom: 1px solid #4FA6E5;
+  clip-path:polygon(0 0, 10px 100%,calc(100% - 10px) 100%,100% 0);
+  box-sizing: border-box;
+}
+.corp-title-text2{
+  padding: 0 20px;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  background: #082F4C;
+  clip-path:polygon(1px 0, 11px 100%,calc(100% - 11px) 100%,calc(100% - 1px) 0);
+}
+.chart-section {
+
+  width: 115%;
+  height:810px;
+}
+.dialogDiv {
+  margin-top: 0px;
+  position: absolute;
+  margin-left: 10px;
+  width: 500px;
+  height: 350px;
+  z-index: 99;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  color: #fff;
+  display: flex;
+  align-items: center; /* 垂直居中 */
+  justify-content: center; /* 水平居中 */
+  padding-left: 20px;
+  padding-top: 40px;
+  &::after {
+    content: "";
+    border: 3px solid #32c5ff;
+    width: 40%;
+    height: 70%;
+    position: absolute;
+    left: -1px;
+    top: -1px;
+    z-index: 1;
+    border-right: none;
+    border-bottom: none;
+    border-radius: 6px 0 0 0;
+  }
+  .box::after {
+    content: "";
+    width: calc(100% - 4px);
+    height: calc(100% - 4px);
+    position: absolute;
+    /* 定义背景色 */
+    background:  linear-gradient(181deg, #021734 0%, #3d1328 100%);
+    /* 水平垂直 居中 */
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    /* 添加圆角 */
+    border-radius: 4px;
+  }
+  .dialog-rect {
+    width: 80%;
+    height: 90%;
+    position: absolute;
+    right: -8px;
+    bottom: -8px;
+    border-radius: 6px;
+    background: #66b5f3;
+    clip-path: polygon(
+      0 0,
+      calc(100% - 10px) 0,
+      100% 10px,
+      100% 100%,
+      10px 100%,
+      0 calc(100% - 10px)
+    );
+    z-index: -2;
+  }
+  .dialog-rect::after {
+    content: "";
+    position: absolute;
+    width: calc(100% - 3px);
+    height: calc(100% - 3px);
+    /* 水平垂直 居中 */
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    background: #093258;
+    border-radius: 4px;
+    clip-path: polygon(
+      0 0,
+      calc(100% - 10px) 0,
+      100% 10px,
+      100% 100%,
+      10px 100%,
+      0 calc(100% - 10px)
+    );
+
+  }
+
+
+}
+
+.h3 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.bottom-charts{
+  margin-top: 50px;
+}

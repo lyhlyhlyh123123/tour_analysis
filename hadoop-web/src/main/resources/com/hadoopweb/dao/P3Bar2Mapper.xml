@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hadoopweb.dao.P3Bar2Mapper">
+  <resultMap id="BaseResultMap" type="com.hadoopweb.pojo.entity.P3Bar2">
+    <!--@mbg.generated-->
+    <!--@Table p3_bar2-->
+    <result column="province" jdbcType="VARCHAR" property="province" />
+    <result column="star_num" jdbcType="INTEGER" property="star_num" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    province, star_num
+  </sql>
+  <select id="find" resultMap="BaseResultMap">
+        <!--@mbg.generated-->
+        select
+        <include refid="Base_Column_List"/>
+        from p3_bar2
+    </select>
+</mapper>

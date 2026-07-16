@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hadoopweb.dao.P2RadarMapper">
+  <resultMap id="BaseResultMap" type="com.hadoopweb.pojo.entity.P2Radar">
+    <!--@mbg.generated-->
+    <!--@Table p2_radar-->
+    <result column="region" jdbcType="VARCHAR" property="region" />
+    <result column="arrivals" jdbcType="DECIMAL" property="arrivals" />
+    <result column="foreigner" jdbcType="DECIMAL" property="foreigner" />
+    <result column="num" jdbcType="DECIMAL" property="num" />
+    <result column="abroad" jdbcType="DECIMAL" property="abroad" />
+    <result column="domestic" jdbcType="DECIMAL" property="domestic" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    region, arrivals, foreigner, num, abroad, domestic
+  </sql>
+  <select id="find" resultMap="BaseResultMap">
+        <!--@mbg.generated-->
+        select
+        <include refid="Base_Column_List"/>
+        from p2_radar
+    </select>
+</mapper>

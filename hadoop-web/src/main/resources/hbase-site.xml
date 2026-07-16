@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<configuration>
+	<!-- mycluster是根据hdfs-site.xml的dfs.nameservices的value进行配置 -->
+	<property>
+		<name>hbase.rootdir</name>
+		<value>hdfs://songkangfei/hbase</value>
+	</property>
+	<property>
+		<name>hbase.master</name>
+		<value>8020</value>
+	</property>
+	<!-- zookeeper集群 -->
+	<property>
+		<name>hbase.zookeeper.quorum</name>
+		<value>spark01:2181,spark02:2181,spark03:2181</value>
+	</property>
+	<property>
+		<name>hbase.cluster.distributed</name>
+		<value>true</value>
+	</property>
+	<property>
+		<name>hbase.unsafe.stream.capability.enforce</name>
+		<value>false</value>
+	</property>
+	<property>
+		<name>phoenix.schema.isNamespaceMappingEnabled</name>
+		<value>true</value>
+	</property>
+	<property>
+		<name>phoenix.schema.mapSystemTablesToNamespace</name>
+		<value>true</value>
+	</property>
+</configuration>

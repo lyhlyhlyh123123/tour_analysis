@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hadoopweb.dao.P1ScatterMapper">
+  <resultMap id="BaseResultMap" type="com.hadoopweb.pojo.entity.P1Scatter">
+    <!--@mbg.generated-->
+    <!--@Table p1_scatter-->
+    <result column="name" jdbcType="VARCHAR" property="name" />
+    <result column="price" jdbcType="DECIMAL" property="price" />
+    <result column="sale" jdbcType="DECIMAL" property="sale" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    `name`, price, sale
+  </sql>
+  <select id="find" resultMap="BaseResultMap">
+        <!--@mbg.generated-->
+        select
+        <include refid="Base_Column_List"/>
+        from p1_scatter
+    </select>
+</mapper>

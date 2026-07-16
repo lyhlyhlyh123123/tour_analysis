@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hadoopweb.dao.P5LineMapper">
+  <resultMap id="BaseResultMap" type="com.hadoopweb.pojo.entity.P5Line">
+    <!--@mbg.generated-->
+    <!--@Table p5_line-->
+    <result column="year" jdbcType="OTHER" property="year" />
+    <result column="income" jdbcType="DECIMAL" property="income" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    `year`, income
+  </sql>
+  <select id="find" resultMap="BaseResultMap">
+        <!--@mbg.generated-->
+        select
+        <include refid="Base_Column_List"/>
+        from p5_line
+    </select>
+</mapper>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hadoopweb.dao.P4Line2Mapper">
+  <resultMap id="BaseResultMap" type="com.hadoopweb.pojo.entity.P4Line2">
+    <!--@mbg.generated-->
+    <!--@Table p4_line2-->
+    <result column="year" jdbcType="OTHER" property="year" />
+    <result column="d_add_rate" jdbcType="DECIMAL" property="d_add_rate" />
+    <result column="a_add_rate" jdbcType="DECIMAL" property="a_add_rate" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    `year`, d_add_rate, a_add_rate
+  </sql>
+  <select id="find" resultMap="BaseResultMap">
+        <!--@mbg.generated-->
+        select
+        <include refid="Base_Column_List"/>
+        from p4_line2
+    </select>
+</mapper>

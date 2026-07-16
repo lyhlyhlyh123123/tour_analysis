@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hadoopweb.dao.P5ThermalMapper">
+  <resultMap id="BaseResultMap" type="com.hadoopweb.pojo.entity.P5Thermal">
+    <!--@mbg.generated-->
+    <!--@Table p5_thermal-->
+    <result column="province" jdbcType="VARCHAR" property="province" />
+    <result column="income2011" jdbcType="DECIMAL" property="income2011" />
+    <result column="income2012" jdbcType="DECIMAL" property="income2012" />
+    <result column="income2013" jdbcType="DECIMAL" property="income2013" />
+    <result column="income2014" jdbcType="DECIMAL" property="income2014" />
+    <result column="income2015" jdbcType="DECIMAL" property="income2015" />
+    <result column="income2016" jdbcType="DECIMAL" property="income2016" />
+    <result column="income2017" jdbcType="DECIMAL" property="income2017" />
+    <result column="income2018" jdbcType="DECIMAL" property="income2018" />
+    <result column="income2019" jdbcType="DECIMAL" property="income2019" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    province, income2011, income2012, income2013, income2014, income2015, income2016,
+    income2017, income2018, income2019
+  </sql>
+  <select id="find" resultMap="BaseResultMap">
+        <!--@mbg.generated-->
+        select
+        <include refid="Base_Column_List"/>
+        from p5_thermal
+    </select>
+</mapper>

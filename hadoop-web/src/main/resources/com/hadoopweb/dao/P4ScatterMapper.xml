@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hadoopweb.dao.P4ScatterMapper">
+  <resultMap id="BaseResultMap" type="com.hadoopweb.pojo.entity.P4Scatter">
+    <!--@mbg.generated-->
+    <!--@Table p4_scatter-->
+    <result column="foreigner" jdbcType="DECIMAL" property="foreigner" />
+    <result column="abroad" jdbcType="DECIMAL" property="abroad" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    foreigner, abroad
+  </sql>
+  <select id="find" resultMap="BaseResultMap">
+        <!--@mbg.generated-->
+        select
+        <include refid="Base_Column_List"/>
+        from p4_scatter
+    </select>
+</mapper>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hadoopweb.dao.P1Bar2Mapper">
+  <resultMap id="BaseResultMap" type="com.hadoopweb.pojo.entity.P1Bar2">
+    <!--@mbg.generated-->
+    <!--@Table p1_bar2-->
+    <result column="city" jdbcType="VARCHAR" property="city" />
+    <result column="num" jdbcType="DECIMAL" property="num" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    city, num
+  </sql>
+  <select id="find" resultMap="BaseResultMap">
+        <!--@mbg.generated-->
+        select
+        <include refid="Base_Column_List"/>
+        from p1_bar2
+    </select>
+</mapper>
